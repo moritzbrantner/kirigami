@@ -15,7 +15,7 @@ rust-version = "1.85"
 
 [workspace.dependencies]
 serde = { version = "=1.0.229", features = ["derive"] }
-serde_json = "=1.0.154"
+serde_json = "=1.0.157"
 earcut = "=0.4.12"
 wasm-bindgen = "=0.2.130"
 bvh-kernels = { git = "https://github.com/moritzbrantner/rust-kernels", rev = "37ee8446042ebece8b84ce359614077d1b545d49" }
