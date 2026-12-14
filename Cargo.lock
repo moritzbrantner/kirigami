@@ -23,7 +23,7 @@ checksum = "87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db"
 [[package]]
 name = "bvh-kernels"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/rust-kernels?rev=3b07b0f1b9809402b13d3cfd60e48aeca87e6977#3b07b0f1b9809402b13d3cfd60e48aeca87e6977"
+source = "git+https://github.com/moritzbrantner/rust-kernels?rev=bfb173947cea272df35ff70306eb0eb559040827#bfb173947cea272df35ff70306eb0eb559040827"
 dependencies = [
  "spatial-kernels",
 ]
@@ -52,7 +52,7 @@ dependencies = [
 [[package]]
 name = "geometry-kernels"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/rust-kernels?rev=3b07b0f1b9809402b13d3cfd60e48aeca87e6977#3b07b0f1b9809402b13d3cfd60e48aeca87e6977"
+source = "git+https://github.com/moritzbrantner/rust-kernels?rev=bfb173947cea272df35ff70306eb0eb559040827#bfb173947cea272df35ff70306eb0eb559040827"
 dependencies = [
  "spatial-kernels",
 ]
@@ -240,7 +240,7 @@ dependencies = [
 [[package]]
 name = "spatial-kernels"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/rust-kernels?rev=3b07b0f1b9809402b13d3cfd60e48aeca87e6977#3b07b0f1b9809402b13d3cfd60e48aeca87e6977"
+source = "git+https://github.com/moritzbrantner/rust-kernels?rev=bfb173947cea272df35ff70306eb0eb559040827#bfb173947cea272df35ff70306eb0eb559040827"
 
 [[package]]
 name = "syn"
