@@ -267,7 +267,7 @@ dependencies = [
 [[package]]
 name = "three-d-animation"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab?rev=a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+source = "git+https://github.com/moritzbrantner/3d-lab?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
 dependencies = [
  "three-d-core",
 ]
@@ -275,7 +275,7 @@ dependencies = [
 [[package]]
 name = "three-d-assets"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab?rev=a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+source = "git+https://github.com/moritzbrantner/3d-lab?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
 dependencies = [
  "three-d-animation",
  "three-d-core",
@@ -284,12 +284,12 @@ dependencies = [
 [[package]]
 name = "three-d-core"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab?rev=a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+source = "git+https://github.com/moritzbrantner/3d-lab?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
 
 [[package]]
 name = "three-d-formats"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab?rev=a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+source = "git+https://github.com/moritzbrantner/3d-lab?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
 dependencies = [
  "base64",
  "gltf",
@@ -303,7 +303,7 @@ dependencies = [
 [[package]]
 name = "three-d-rigged-assets"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab?rev=a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+source = "git+https://github.com/moritzbrantner/3d-lab?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
 dependencies = [
  "three-d-animation",
  "three-d-core",
