@@ -21,7 +21,7 @@ wasm-bindgen = "=0.2.130"
 bvh-kernels = { git = "https://github.com/moritzbrantner/rust-kernels", rev = "bfb173947cea272df35ff70306eb0eb559040827" }
 geometry-kernels = { git = "https://github.com/moritzbrantner/rust-kernels", rev = "bfb173947cea272df35ff70306eb0eb559040827" }
 spatial-kernels = { git = "https://github.com/moritzbrantner/rust-kernels", rev = "bfb173947cea272df35ff70306eb0eb559040827" }
-three-d-animation = { git = "https://github.com/moritzbrantner/3d-lab", rev = "371d7059626f0a4730bcb4d5881802f1f07965db", package = "three-d-animation" }
-three-d-assets = { git = "https://github.com/moritzbrantner/3d-lab", rev = "371d7059626f0a4730bcb4d5881802f1f07965db", package = "three-d-assets" }
-three-d-core = { git = "https://github.com/moritzbrantner/3d-lab", rev = "371d7059626f0a4730bcb4d5881802f1f07965db", package = "three-d-core" }
-three-d-formats = { git = "https://github.com/moritzbrantner/3d-lab", rev = "371d7059626f0a4730bcb4d5881802f1f07965db", package = "three-d-formats" }
+three-d-animation = { git = "https://github.com/moritzbrantner/3d-lab", rev = "935b1e1ab954ce2b41a81826f44894e1f2c68d62", package = "three-d-animation" }
+three-d-assets = { git = "https://github.com/moritzbrantner/3d-lab", rev = "935b1e1ab954ce2b41a81826f44894e1f2c68d62", package = "three-d-assets" }
+three-d-core = { git = "https://github.com/moritzbrantner/3d-lab", rev = "935b1e1ab954ce2b41a81826f44894e1f2c68d62", package = "three-d-core" }
+three-d-formats = { git = "https://github.com/moritzbrantner/3d-lab", rev = "935b1e1ab954ce2b41a81826f44894e1f2c68d62", package = "three-d-formats" }
